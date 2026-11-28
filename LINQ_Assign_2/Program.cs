@@ -21,6 +21,13 @@ namespace LINQ_Assign_2
             var results4 = ProductList.Where(p => p.Category == "seafood").All(p=>p.UnitsInStock>0);
 
             Console.WriteLine(results4);
+
+            //5st
+            int[] ids = { 3, 9, 13, 18 };
+            var reuslts5= ids.Contains(9);
+            
+            Console.WriteLine(reuslts5);
+
             //foreach (var result in results4)
             //{
             //    Console.WriteLine(result);
