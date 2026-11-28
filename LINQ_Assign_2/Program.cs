@@ -12,7 +12,11 @@ namespace LINQ_Assign_2
 
             //2st
             var results2 = ProductList.Skip(5).Take(5);
-            foreach (var result in results2)
+
+
+            //3st 
+            var results3 =ProductList.Where(p=>p.UnitPrice < 25).OrderBy(p=>p.UnitPrice);
+            foreach (var result in results3)
             {
                 Console.WriteLine(result);
             }
