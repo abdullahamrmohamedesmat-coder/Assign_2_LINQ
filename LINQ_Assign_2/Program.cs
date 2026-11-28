@@ -33,17 +33,14 @@ namespace LINQ_Assign_2
 
             //7st
             var results7 = ProductList.GroupBy(p => p.Category).Select(g => new { Category = g.Key, ProductsNames = g.Select(p => p.ProductName) });
-            foreach (var g in results7)
-            {
-                
-                Console.WriteLine(g.Category);
-                Console.WriteLine("--------------");
-                foreach (var p in g.ProductsNames)
-                {
-                    Console.WriteLine(p);
-                }
-                Console.WriteLine("--------------");
 
+
+            //8st
+
+            var results8 = ProductList.GroupBy(p => p.Category).Where(g => g.Count() > 3).Select(g => new { Category = g.Key, Count = g.Count() });
+            foreach (var g in results8)
+            {
+                Console.WriteLine($"{g.Category} has {g.Count} products");
             }
 
 
