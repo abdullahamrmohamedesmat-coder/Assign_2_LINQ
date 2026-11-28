@@ -28,10 +28,23 @@ namespace LINQ_Assign_2
             
             Console.WriteLine(reuslts5);
 
-            //foreach (var result in results4)
-            //{
-            //    Console.WriteLine(result);
-            //}
+            //6st
+            var results6= ProductList.GroupBy(p => p.Category).Select(g => new { Category = g.Key, Count = g.Count() });
+
+            //7st
+            var results7 = ProductList.GroupBy(p => p.Category).Select(g => new { Category = g.Key, ProductsNames = g.Select(p => p.ProductName) });
+            foreach (var g in results7)
+            {
+                
+                Console.WriteLine(g.Category);
+                Console.WriteLine("--------------");
+                foreach (var p in g.ProductsNames)
+                {
+                    Console.WriteLine(p);
+                }
+                Console.WriteLine("--------------");
+
+            }
 
 
         }
