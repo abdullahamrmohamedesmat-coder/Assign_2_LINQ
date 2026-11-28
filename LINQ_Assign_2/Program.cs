@@ -16,10 +16,15 @@ namespace LINQ_Assign_2
 
             //3st 
             var results3 =ProductList.Where(p=>p.UnitPrice < 25).OrderBy(p=>p.UnitPrice);
-            foreach (var result in results3)
-            {
-                Console.WriteLine(result);
-            }
+
+            //4st 
+            var results4 = ProductList.Where(p => p.Category == "seafood").All(p=>p.UnitsInStock>0);
+
+            Console.WriteLine(results4);
+            //foreach (var result in results4)
+            //{
+            //    Console.WriteLine(result);
+            //}
 
 
         }
