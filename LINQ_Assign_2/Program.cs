@@ -9,10 +9,15 @@ namespace LINQ_Assign_2
             //1st 
             var results = ProductList.OrderByDescending(p => p.UnitPrice).Take(3);
 
-            foreach (var result in results)
+
+            //2st
+            var results2 = ProductList.Skip(5).Take(5);
+            foreach (var result in results2)
             {
                 Console.WriteLine(result);
             }
+
+
         }
     }
 }
