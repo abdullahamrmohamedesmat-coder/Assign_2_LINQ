@@ -66,7 +66,13 @@ namespace LINQ_Assign_2
             //12st
             var result12 = ProductList.Select(p=>p.Category).Distinct();
 
-            foreach (var item in result12)
+            //13st
+            int[] setA = { 1, 3, 5, 7, 9, 11, 13 };
+            int[] setB = { 3, 6, 9, 12, 15, 13 };
+            var resultSet = setA.Except(setB);
+            var result13 = ProductList.Select(p => p.ProductID).Intersect(resultSet);
+
+            foreach (var item in result13)
             {
                 Console.WriteLine(item);
             }
