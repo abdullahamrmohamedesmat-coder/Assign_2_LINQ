@@ -56,15 +56,20 @@ namespace LINQ_Assign_2
             //Console.WriteLine(result10);
 
             //11st
-            var Expensive = ProductList.Max(p=>p.UnitPrice);
-            Console.WriteLine(Expensive);
-            
-
-            var cheapest = ProductList.Min(p => p.UnitPrice);
-            Console.WriteLine(cheapest);
+            //var Expensive = ProductList.Max(p=>p.UnitPrice);
+            //Console.WriteLine(Expensive);
 
 
-          
+            //var cheapest = ProductList.Min(p => p.UnitPrice);
+            //Console.WriteLine(cheapest);
+
+            //12st
+            var result12 = ProductList.Select(p=>p.Category).Distinct();
+
+            foreach (var item in result12)
+            {
+                Console.WriteLine(item);
+            }
 
 
         }
