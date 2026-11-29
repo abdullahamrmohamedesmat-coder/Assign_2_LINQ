@@ -38,10 +38,26 @@ namespace LINQ_Assign_2
             //8st
 
             var results8 = ProductList.GroupBy(p => p.Category).Where(g => g.Count() > 3).Select(g => new { Category = g.Key, Count = g.Count() });
-            foreach (var g in results8)
-            {
-                Console.WriteLine($"{g.Category} has {g.Count} products");
-            }
+
+            //9st
+            var results9 = from p in CustomerList
+                           group p by p.Country into g
+                           where g.Count() > 3
+                           select  new{
+                           
+                             country = g.Key,
+                              count = g.Count(),
+                              TotalOrdervalue = g.Sum(c => c.Orders.Sum(o => o.Total))
+                           
+                           };
+
+            //10st
+            var result10 = ProductList.Sum(p => p.UnitsInStock);
+            Console.WriteLine(result10);
+            //foreach (var g in results9)
+            //{
+            //    Console.WriteLine(g);
+            //}
 
 
         }
