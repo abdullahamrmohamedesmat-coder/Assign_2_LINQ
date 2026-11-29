@@ -52,12 +52,19 @@ namespace LINQ_Assign_2
                            };
 
             //10st
-            var result10 = ProductList.Sum(p => p.UnitsInStock);
-            Console.WriteLine(result10);
-            //foreach (var g in results9)
-            //{
-            //    Console.WriteLine(g);
-            //}
+            //var result10 = ProductList.Sum(p => p.UnitsInStock);
+            //Console.WriteLine(result10);
+
+            //11st
+            var Expensive = ProductList.Max(p=>p.UnitPrice);
+            Console.WriteLine(Expensive);
+            
+
+            var cheapest = ProductList.Min(p => p.UnitPrice);
+            Console.WriteLine(cheapest);
+
+
+          
 
 
         }
