@@ -108,6 +108,9 @@ namespace LINQ_Assign_2
             var customerCompany=CustomerList.Select(c => c.CustomerName).Take(3);   
             var result20 = productNames.Concat(customerCompany);
 
+
+            //21st
+            var result21 = ProductList.Zip(CustomerList, (p, c) => $"{p.ProductName} - {c.CustomerName}");
             foreach (var item in result20)
             {
                 Console.WriteLine(item);
