@@ -87,6 +87,10 @@ namespace LINQ_Assign_2
 
             Console.WriteLine(ProductDict[18]);
 
+            //16st
+            var result17 = ProductList.FirstOrDefault(p=>p.UnitPrice>500);
+            Console.WriteLine(result17);
+
        
 
         }
