@@ -91,7 +91,14 @@ namespace LINQ_Assign_2
             var result17 = ProductList.FirstOrDefault(p=>p.UnitPrice>500);
             Console.WriteLine(result17);
 
-       
+            //17st
+
+            var result_17 = Enumerable.Range(1, 10).Select(i => new { Multi = i, result = 7 * i });
+
+            foreach(var item in result_17)
+            {
+                Console.WriteLine(item);
+            }
 
         }
     }
