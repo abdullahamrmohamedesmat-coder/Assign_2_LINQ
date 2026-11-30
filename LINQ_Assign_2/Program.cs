@@ -82,10 +82,12 @@ namespace LINQ_Assign_2
             string[] list2 = { "france", "SPAIN", "Italy" };
             var resultCountries= list1.Except(list2, StringComparer.OrdinalIgnoreCase);
 
-            foreach(var country in resultCountries)
-            {
-                Console.WriteLine(country);
-            }
+            //15st 
+            Dictionary<int,Product> ProductDict = ProductList.ToDictionary(p => p.ProductID);
+
+            Console.WriteLine(ProductDict[18]);
+
+       
 
         }
     }
