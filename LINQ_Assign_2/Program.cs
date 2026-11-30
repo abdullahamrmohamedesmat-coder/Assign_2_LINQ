@@ -77,6 +77,15 @@ namespace LINQ_Assign_2
                 Console.WriteLine(item);
             }
 
+            //14st 
+            string[] list1 = { "Germany", "France", "UK", "Spain" };
+            string[] list2 = { "france", "SPAIN", "Italy" };
+            var resultCountries= list1.Except(list2, StringComparer.OrdinalIgnoreCase);
+
+            foreach(var country in resultCountries)
+            {
+                Console.WriteLine(country);
+            }
 
         }
     }
