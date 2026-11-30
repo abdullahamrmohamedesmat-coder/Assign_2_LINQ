@@ -95,10 +95,16 @@ namespace LINQ_Assign_2
 
             var result_17 = Enumerable.Range(1, 10).Select(i => new { Multi = i, result = 7 * i });
 
+
             foreach(var item in result_17)
             {
                 Console.WriteLine(item);
             }
+
+            //19st
+
+            var result19=Enumerable.Range(1,30).Where(i=>i%2==0);
+            Console.WriteLine(string.Join(", ", result19));
 
         }
     }
