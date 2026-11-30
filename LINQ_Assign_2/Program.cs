@@ -94,18 +94,24 @@ namespace LINQ_Assign_2
             //17st
 
             var result_17 = Enumerable.Range(1, 10).Select(i => new { Multi = i, result = 7 * i });
+            var result19 = Enumerable.Range(1, 30).Where(i => i % 2 == 0);
+            Console.WriteLine(string.Join(", ", result19));
 
 
-            foreach(var item in result_17)
+            foreach (var item in result_17)
             {
                 Console.WriteLine(item);
             }
 
-            //19st
+            //20st
+            var productNames=ProductList.Select(p => p.ProductName).Take(3);
+            var customerCompany=CustomerList.Select(c => c.CustomerName).Take(3);   
+            var result20 = productNames.Concat(customerCompany);
 
-            var result19=Enumerable.Range(1,30).Where(i=>i%2==0);
-            Console.WriteLine(string.Join(", ", result19));
-
+            foreach (var item in result20)
+            {
+                Console.WriteLine(item);
+            }
         }
     }
 }
